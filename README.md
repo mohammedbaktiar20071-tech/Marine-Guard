@@ -1,1 +1,0 @@
-# -Wildlife-Protection-App
