@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3c5d">
+  <meta name="description" content="An educational marine conservation learning demo.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>Marine Guard | Ocean Learning Lab</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Marine Guard home"><img src="icons/icon.svg" alt="" width="38" height="38"><span><strong>MARINE GUARD</strong><small>OCEAN LEARNING LAB</small></span></a>
+    <span class="demo-pill">EDUCATIONAL DEMO</span>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">EXPLORE · LEARN · PROTECT</p>
+        <h1>Healthy oceans<br><em>start with knowledge.</em></h1>
+        <p class="intro">Explore marine habitats, learn why protected areas matter, and test your knowledge with a short interactive challenge.</p>
+        <a class="primary-link" href="#learn">Start exploring <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="ocean-art" role="img" aria-label="Illustration of a coral reef and marine life"><div class="sun"></div><div class="fish fish-one">◀</div><div class="fish fish-two">◀</div><div class="coral coral-one"></div><div class="coral coral-two"></div><div class="seaweed"></div><span class="bubble b1"></span><span class="bubble b2"></span><span class="bubble b3"></span></div>
+    </section>
+
+    <section class="notice" aria-label="Important demo limitation"><strong>Demo notice</strong><p>This is a learning prototype. It does not use GPS, map real marine boundaries, identify safe routes or moorings, or provide official legal or emergency advice. All diagrams and scenarios are illustrative.</p></section>
+
+    <section id="learn" class="section">
+      <div class="section-heading"><div><p class="eyebrow">01 / LEARN</p><h2>Discover the blue world</h2></div><p>Explore a few key ideas behind marine conservation.</p></div>
+      <div class="topic-grid">
+        <article class="topic-card"><div class="topic-icon">🐢</div><h3>Seagrass meadows</h3><p>Seagrass beds provide habitat and nursery areas for marine life. They also store carbon and help stabilize sediments.</p><span class="tag">HABITAT</span></article>
+        <article class="topic-card"><div class="topic-icon">🪸</div><h3>Coral communities</h3><p>Coral reefs support diverse ecosystems. They can be sensitive to warming water, pollution, and physical damage.</p><span class="tag">BIODIVERSITY</span></article>
+        <article class="topic-card"><div class="topic-icon">🐬</div><h3>Marine wildlife</h3><p>Dugongs, turtles, dolphins, fish, and seabirds depend on healthy marine habitats and responsible human activity.</p><span class="tag">WILDLIFE</span></article>
+      </div>
+    </section>
+
+    <section class="section zone-section">
+      <div class="section-heading"><div><p class="eyebrow">02 / UNDERSTAND</p><h2>What is a protected area?</h2></div><p>A simple conceptual model—not a geographic chart.</p></div>
+      <div class="concept-panel">
+        <div class="concept-visual" aria-label="Illustrative diagram showing a central conservation area surrounded by a wider learning area">
+          <div class="concept-outer"><span>WIDER AREA</span><div class="concept-inner"><span>HIGH-PROTECTION<br>EXAMPLE</span><div class="concept-core">CORE</div></div></div>
+        </div>
+        <div class="concept-text"><h3>Different places can have different goals</h3><p>Protected-area systems may use different zones for conservation, research, education, and carefully managed activities. The names, boundaries, and rules depend on the official plan for each location.</p><p class="muted">This graphic is fictional and has no coordinates or real-world boundary data.</p></div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-heading"><div><p class="eyebrow">03 / CHECK YOUR KNOWLEDGE</p><h2>Ocean quiz</h2></div><p>Three quick questions. See how much you remember.</p></div>
+      <div class="quiz-card">
+        <div class="quiz-top"><span id="question-count">QUESTION 1 OF 3</span><span id="score-label">SCORE: 0</span></div>
+        <div class="progress-track"><div id="progress-fill"></div></div>
+        <h3 id="question-text">Why are seagrass meadows important?</h3>
+        <div id="answer-list" class="answer-list"></div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+        <div class="quiz-actions"><button id="next-question" class="primary-button" type="button" disabled>Next question →</button><button id="restart-quiz" class="secondary-button" type="button">Restart</button></div>
+      </div>
+    </section>
+
+    <section class="footer-cta"><p class="eyebrow">SMALL ACTIONS MATTER</p><h2>Be curious. Be considerate.<br>Help protect ocean life.</h2><p>Use trusted local authorities and official sources for location-specific rules and safety information.</p></section>
+  </main>
+  <footer><span>MARINE GUARD · EDUCATIONAL PROTOTYPE</span><span>Offline-friendly learning experience</span></footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
