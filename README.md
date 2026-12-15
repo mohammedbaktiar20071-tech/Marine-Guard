@@ -53,6 +53,6 @@ test/quiz.test.js              Automated quiz-content checks
 
 ## Competition presentation notes
 
-Suggested description: “Marine Guard is an educational prototype that helps learners understand marine habitats and conservation principles. It demonstrates responsive web design, offline-first delivery, and interactive learning.”
+Marine Guard is an educational prototype that helps learners understand marine habitats and conservation principles. It demonstrates responsive web design, offline-first delivery, and interactive learning.
 
-Do not describe this version as a live marine monitoring, navigation, or safety system.
+
