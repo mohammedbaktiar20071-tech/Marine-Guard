@@ -1,9 +1,0 @@
-{
-  "name": "marine-guard-learning-lab",
-  "version": "1.0.0",
-  "description": "Offline-friendly educational marine conservation demo for a student competition.",
-  "private": true,
-  "type": "module",
-  "scripts": { "start": "node scripts/serve.js", "test": "node --test" },
-  "engines": { "node": ">=18" }
-}
