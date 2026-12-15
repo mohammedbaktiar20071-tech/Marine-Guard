@@ -4,7 +4,7 @@ A responsive, offline-friendly educational prototype for a student competition. 
 
 ## Important scope
 
-This repository is an **educational demo only**. It does not request or use GPS, display real marine boundaries, identify routes or moorings, simulate vessel travel, issue navigation alerts, or provide official legal or emergency advice. The protected-area diagram is conceptual and has no coordinates. The learning text is general background, not a statement of local law. Use current information from the relevant official authority for any real-world activity.
+This repository is an **educational demo only**. It may request or use GPS, display real marine boundaries, identify routes or moorings, simulate vessel travel, issue navigation alerts, or provide official legal or emergency advice. The protected-area diagram does not include accurate coordinates. The learning text is general background, not a statement of local law. Use current information from the relevant official authority for any real-world activity.
 
 ## Features
 
